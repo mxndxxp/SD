@@ -10,12 +10,10 @@ const content = {
   en: {
     title: "Welcome to Shree Siddhivinayak Jyotish",
     quote: `Om Man Samarthya Data Shree Aniruddha Yanamaha`,
-    paidService: "सिद्धिविनायक ज्योतिषमार्फत पुरविण्यात येणाऱ्या सर्व सेवा या सशुल्क आहेत."
   },
   mr: {
     title: "श्री सिद्धिविनायक ज्योतिषमध्ये आपले स्वागत आहे",
     quote: "ॐ मन: सामर्थ्यदाता श्री अनिरुद्धाय नमः",
-    paidService: "सिद्धिविनायक ज्योतिषमार्फत पुरविण्यात येणाऱ्या सर्व सेवा या सशुल्क आहेत."
   }
 }
 
@@ -61,7 +59,7 @@ export const Hero = ({ lang }: { lang: 'en' | 'mr' }) => {
                       </Button>
                     </div>
                     <p className="mt-4 text-white font-bold [text-shadow:0_1px_4px_rgba(0,0,0,0.6)]">
-                      {content.mr.paidService}
+                      सिद्धिविनायक ज्योतिषमार्फत पुरविण्यात येणाऱ्या सर्व सेवा या सशुल्क आहेत.
                     </p>
                 </div>
                 <div className="flex justify-center items-center mt-8 md:mt-0">
